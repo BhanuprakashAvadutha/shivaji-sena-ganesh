@@ -1,0 +1,1 @@
+﻿Place event photos here (jpg/png) and link them in index.html

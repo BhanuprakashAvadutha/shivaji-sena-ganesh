@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shivaji Sena Youth — Ganesh Utsav Dubbak | 8 Years of Devotion</title>
+<meta name="description" content="Shivaji Sena Youth, Dubbak — celebrating Ganesh Chaturthi & Navratri for 8 glorious years. Annadanam, cultural nights, devotion and unity." />
+<meta property="og:title" content="Shivaji Sena Youth — Ganesh Utsav Dubbak" />
+<meta property="og:description" content="8 years of devotion, culture and seva. గణేశ నవరాత్రి ఉత్సవాలు — దుబ్బాక." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕉️</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Marcellus&family=Yatra+One&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Telugu:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ══════════ PRELOADER ══════════ -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="om-symbol">ॐ</div>
+    <div class="preloader-bar"><span></span></div>
+    <p class="preloader-text">శ్రీ గణేశాయ నమః</p>
+  </div>
+</div>
+
+<!-- ══════════ ENTER OVERLAY (sound gate) ══════════ -->
+<div id="enter-overlay">
+  <div class="enter-inner">
+    <div class="enter-ganesh">🕉️</div>
+    <h1 class="enter-title">Vakratunda Mahakaya</h1>
+    <p class="enter-sub">వక్రతుండ మహాకాయ సూర్యకోటి సమప్రభ</p>
+    <p class="enter-desc">Shivaji Sena Youth welcomes you to 8 years of devotion</p>
+    <button id="enter-btn" class="enter-btn">
+      <span class="bell">🔔</span> Enter with Blessings
+    </button>
+    <button id="enter-silent" class="enter-silent">Enter in silence</button>
+  </div>
+</div>
+
+<!-- ══════════ AMBIENT CANVAS (petals / diyas) ══════════ -->
+<canvas id="ambient-canvas"></canvas>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav id="navbar">
+  <div class="nav-brand">
+    <span class="nav-flag"></span>
+    <span class="nav-name">Shivaji Sena <em>Youth</em></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#legacy">Our Legacy</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#donate">Contribute</a></li>
+  </ul>
+  <button id="sound-toggle" class="sound-toggle" aria-label="Toggle music">
+    <span class="sound-bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <button id="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<main>
+
+<!-- ══════════ HERO ══════════ -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-mandala"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal">॥ శ్రీ గణేశాయ నమః ॥</p>
+    <h1 class="hero-title">
+      <span class="line">Ganesh</span>
+      <span class="line gold">Utsav</span>
+      <span class="line small">Dubbak</span>
+    </h1>
+    <p class="hero-shloka reveal">
+      Vakratunda Mahakaya Suryakoti Samaprabha<br/>
+      Nirvighnam Kuru Me Deva Sarva Karyeshu Sarvada
+    </p>
+    <div class="hero-badges reveal">
+      <span class="badge">🚩 Shivaji Sena Youth</span>
+      <span class="badge">🐘 8 Years of Seva</span>
+      <span class="badge">🪔 Est. 2018</span>
+    </div>
+    <a href="#legacy" class="hero-cta reveal">Begin the Darshan <span>↓</span></a>
+  </div>
+  <div class="hero-diya left">🪔</div>
+  <div class="hero-diya right">🪔</div>
+</section>
+
+<!-- ══════════ COUNTDOWN ══════════ -->
+<section id="countdown">
+  <p class="count-label">Next Ganesh Chaturthi — <span class="telugu">వినాయక చవితి</span></p>
+  <div class="count-grid">
+    <div class="count-box"><span id="cd-days">--</span><label>Days</label></div>
+    <div class="count-box"><span id="cd-hours">--</span><label>Hours</label></div>
+    <div class="count-box"><span id="cd-mins">--</span><label>Minutes</label></div>
+    <div class="count-box"><span id="cd-secs">--</span><label>Seconds</label></div>
+  </div>
+</section>
+
+<!-- ══════════ SHIVAJI TRIBUTE / LEGACY ══════════ -->
+<section id="legacy">
+  <div class="saffron-band">
+    <div class="fort-silhouette"></div>
+    <div class="legacy-content">
+      <p class="section-eyebrow">॥ हर हर महादेव ॥</p>
+      <h2 class="section-title">The Spirit of <span class="gold">Chhatrapati Shivaji Maharaj</span></h2>
+      <p class="legacy-quote">"स्वराज्य हा माझा जन्मसिद्ध हक्क आहे"</p>
+      <p class="legacy-text">
+        Our youth group carries the name of the great Chhatrapati Shivaji Maharaj —
+        a symbol of courage, dharma, and selfless service to the people.
+        Just as Maharaj protected culture and united his people, Shivaji Sena Youth of Dubbak
+        unites our colony every year in devotion to Lord Ganesha — through seva,
+        celebration, and the preservation of our Hindu heritage.
+      </p>
+      <div class="legacy-values">
+        <div class="value-card"><span>⚔️</span><h3>Courage — ధైర్యం</h3><p>Standing for dharma and community</p></div>
+        <div class="value-card"><span>🤝</span><h3>Seva — సేవ</h3><p>Selfless service through Annadanam</p></div>
+        <div class="value-card"><span>🛕</span><h3>Sanskriti — సంస్కృతి</h3><p>Preserving traditions for the next generation</p></div>
+        <div class="value-card"><span>🚩</span><h3>Unity — ఐక్యత</h3><p>One colony, one family, one celebration</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 8-YEAR JOURNEY TIMELINE ══════════ -->
+<section id="journey">
+  <p class="section-eyebrow">Our Story</p>
+  <h2 class="section-title">8 Years of <span class="gold">Devotion</span></h2>
+  <p class="section-sub">From a small pandal in 2018 to the grandest utsav in Dubbak — ఎనిమిది సంవత్సరాల ప్రయాణం</p>
+  <div class="timeline">
+    <div class="timeline-line"><span class="timeline-progress"></span></div>
+    <!-- Edit each year's story below -->
+    <div class="tl-item"><div class="tl-year">2018</div><div class="tl-card"><h3>The Beginning 🌱</h3><p>A handful of young hearts installed our first Ganesha idol. The colony gathered, and a tradition was born.</p><div class="tl-photo" data-photo="2018">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2019</div><div class="tl-card"><h3>Growing Together 🪔</h3><p>Our first Annadanam — food distribution to hundreds. The pandal grew bigger, and so did our family.</p><div class="tl-photo" data-photo="2019">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2020</div><div class="tl-card"><h3>Faith in Hard Times 🙏</h3><p>Even in difficult times, devotion never stopped. A humble, safe celebration kept the flame alive.</p><div class="tl-photo" data-photo="2020">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2021</div><div class="tl-card"><h3>The Return 🎉</h3><p>The colony returned in full spirit — bhajans, aarti, and the joy of togetherness once again.</p><div class="tl-photo" data-photo="2021">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2022</div><div class="tl-card"><h3>Cultural Nights 💃</h3><p>Dance competitions and cultural programs began — our youth and children lit up the stage.</p><div class="tl-photo" data-photo="2022">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2023</div><div class="tl-card"><h3>Grand Navratri 🌺</h3><p>Nine nights of celebration — Ganesh Navratri became the heartbeat of our colony.</p><div class="tl-photo" data-photo="2023">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2024</div><div class="tl-card"><h3>Bigger Than Ever 🐘</h3><p>Our grandest idol, largest Annadanam, and unforgettable visarjan shobha yatra.</p><div class="tl-photo" data-photo="2024">Photo — coming soon</div></div></div>
+    <div class="tl-item"><div class="tl-year">2025</div><div class="tl-card"><h3>8th Year — A Milestone 👑</h3><p>Eight years of unbroken devotion. Shivaji Sena Youth thanks every family of Dubbak.</p><div class="tl-photo" data-photo="2025">Photo — coming soon</div></div></div>
+  </div>
+</section>
+
+<!-- ══════════ EVENTS ══════════ -->
+<section id="events">
+  <p class="section-eyebrow">What We Organise</p>
+  <h2 class="section-title">Utsav <span class="gold">Events</span></h2>
+  <div class="events-grid">
+    <article class="event-card">
+      <div class="event-icon">🍛</div>
+      <h3>Annadanam <span class="telugu">అన్నదానం</span></h3>
+      <p>Free food distribution to every devotee — because feeding people is the highest seva. Hundreds served daily during the utsav.</p>
+    </article>
+    <article class="event-card">
+      <div class="event-icon">💃</div>
+      <h3>Dance & Cultural Nights <span class="telugu">సాంస్కృతిక కార్యక్రమాలు</span></h3>
+      <p>Children and youth perform classical, folk and devotional dances. Prizes, lights, and memories for life.</p>
+    </article>
+    <article class="event-card">
+      <div class="event-icon">🪔</div>
+      <h3>Daily Aarti & Bhajans <span class="telugu">హారతి & భజనలు</span></h3>
+      <p>Morning and evening aarti with the whole colony. Bhajan sandhya fills the streets with devotion.</p>
+    </article>
+    <article class="event-card">
+      <div class="event-icon">🎨</div>
+      <h3>Kids Competitions <span class="telugu">పోటీలు</span></h3>
+      <p>Drawing, rangoli, fancy dress and quiz competitions — nurturing culture in our youngest devotees.</p>
+    </article>
+    <article class="event-card">
+      <div class="event-icon">🌊</div>
+      <h3>Ganesh Visarjan <span class="telugu">నిమజ్జనం</span></h3>
+      <p>The grand shobha yatra — drums, dancing, and tearful goodbyes. "Ganpati Bappa Morya, Purchya Varshi Laukariya!"</p>
+    </article>
+    <article class="event-card">
+      <div class="event-icon">🎁</div>
+      <h3>Prasadam & Gifts <span class="telugu">ప్రసాదం పంపిణీ</span></h3>
+      <p>Laddu prasadam, gift distribution to children and elders — everyone leaves with Bappa's blessings.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ══════════ GALLERY ══════════ -->
+<section id="gallery">
+  <p class="section-eyebrow">Moments of Devotion</p>
+  <h2 class="section-title">Gallery <span class="gold">గ్యాలరీ</span></h2>
+  <p class="section-sub">Upload your photos to <code>assets/gallery/</code> and they'll shine here.</p>
+  <div class="swiper gallery-swiper">
+    <div class="swiper-wrapper">
+      <!-- Replace the placeholders with <img src="assets/gallery/1.jpg"> etc. -->
+      <div class="swiper-slide"><div class="g-ph">🐘<span>Ganesha Idol 2024</span></div></div>
+      <div class="swiper-slide"><div class="g-ph">🍛<span>Annadanam Seva</span></div></div>
+      <div class="swiper-slide"><div class="g-ph">💃<span>Cultural Night</span></div></div>
+      <div class="swiper-slide"><div class="g-ph">🪔<span>Evening Aarti</span></div></div>
+      <div class="swiper-slide"><div class="g-ph">🥁<span>Visarjan Yatra</span></div></div>
+      <div class="swiper-slide"><div class="g-ph">👨‍👩‍👧‍👦<span>Colony Family</span></div></div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>
+
+<!-- ══════════ TEAM ══════════ -->
+<section id="team">
+  <p class="section-eyebrow">The Hands Behind the Utsav</p>
+  <h2 class="section-title">Shivaji Sena <span class="gold">Youth</span></h2>
+  <p class="section-sub">Every volunteer is a pillar of this celebration — edit names in index.html</p>
+  <div class="team-grid">
+    <div class="team-card"><div class="team-avatar">🚩</div><h3>Member Name</h3><p>President</p></div>
+    <div class="team-card"><div class="team-avatar">🚩</div><h3>Member Name</h3><p>Vice President</p></div>
+    <div class="team-card"><div class="team-avatar">🚩</div><h3>Member Name</h3><p>Treasurer</p></div>
+    <div class="team-card"><div class="team-avatar">🚩</div><h3>Member Name</h3><p>Events Lead</p></div>
+    <div class="team-card"><div class="team-avatar">🚩</div><h3>Member Name</h3><p>Annadanam Lead</p></div>
+    <div class="team-card"><div class="team-avatar">🚩</div><h3>Member Name</h3><p>Volunteer</p></div>
+  </div>
+</section>
+
+<!-- ══════════ DONATE ══════════ -->
+<section id="donate">
+  <div class="donate-card">
+    <p class="section-eyebrow">Support the Utsav</p>
+    <h2 class="section-title">Contribute <span class="gold">విరాళం</span></h2>
+    <p class="donate-text">
+      Every rupee goes to the idol, Annadanam, decorations and cultural events.
+      Your contribution is Bappa's blessing returned to the community.
+    </p>
+    <div class="donate-grid">
+      <div class="donate-qr">
+        <!-- Replace with: <img src="assets/upi-qr.png" alt="UPI QR"> -->
+        <div class="qr-placeholder">📱<br/>UPI QR<br/><small>upload assets/upi-qr.png</small></div>
+      </div>
+      <div class="donate-details">
+        <p><strong>UPI ID:</strong> <span class="upi-id">yourname@upi</span></p>
+        <p><strong>Contact:</strong> +91 XXXXX XXXXX</p>
+        <p class="donate-note">🙏 All contributions are recorded and announced transparently during the utsav.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-mantra">॥ గణపతి బప్పా మోరయా ॥</div>
+  <p class="footer-line">Shivaji Sena Youth — Dubbak, Telangana</p>
+  <p class="footer-small">Celebrating Ganesh Chaturthi & Navratri since 2018 · Made with 🧡 devotion</p>
+</footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/howler@2.2.4/dist/howler.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
